@@ -130,6 +130,7 @@ declare function createWatcher(path: string): Promise<number>;
 declare function removeWatcher(id: number): Promise<number>;
 declare function getWatchers(): Promise<Watcher[]>;
 declare function updateOpenedFile(id: number, event: string, data?: any): Promise<void>;
+declare function getOpenedFiles(): Promise<number[]>;
 declare function getOpenedFileInfo(id: number): Promise<OpenedFile>;
 declare function readDirectory(path: string, options?: DirectoryReaderOptions): Promise<DirectoryEntry[]>;
 declare function copy(source: string, destination: string, options?: CopyOptions): Promise<void>;
@@ -562,7 +563,7 @@ declare namespace custom {
 	export { getMethods };
 }
 declare namespace filesystem {
-	export { access, appendBinaryFile, appendFile, chmod, chown, copy, createDirectory, createWatcher, getAbsolutePath, getJoinedPath, getNormalizedPath, getOpenedFileInfo, getPathParts, getPermissions, getRelativePath, getStats, getUnnormalizedPath, getWatchers, move, openFile, readBinaryFile, readDirectory, readFile, remove, removeWatcher, setPermissions, updateOpenedFile, writeBinaryFile, writeFile };
+	export { access, appendBinaryFile, appendFile, chmod, chown, copy, createDirectory, createWatcher, getAbsolutePath, getJoinedPath, getNormalizedPath, getOpenedFileInfo, getOpenedFiles, getPathParts, getPermissions, getRelativePath, getStats, getUnnormalizedPath, getWatchers, move, openFile, readBinaryFile, readDirectory, readFile, remove, removeWatcher, setPermissions, updateOpenedFile, writeBinaryFile, writeFile };
 }
 declare namespace os {
 	export { execCommand, getEnv, getEnvs, getLocaleInfo, getPath, getSpawnedProcesses, open$1 as open, setEnv, setTray, showFolderDialog, showMessageBox, showNotification, showOpenDialog, showSaveDialog, spawnProcess, trashItem, updateSpawnedProcess };
