@@ -85,9 +85,9 @@ See source in [benchmark/01-empty-app](https://github.com/Elanis/web-to-desktop-
 
 |  | [Electron](https://github.com/electron/electron) | [Tauri](https://github.com/tauri-apps/tauri) | [NW.JS](https://github.com/nwjs/nw.js) | [Wails](https://github.com/wailsapp/wails) | [NodeGui](https://github.com/nodegui/nodegui) | [Neutralino](https://github.com/neutralinojs/neutralinojs) | [Flutter](https://github.com/flutter/flutter) | [.Net MAUI w/ Vue](https://github.com/dotnet/maui) |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| ***Windows (x64)*** | ≈373MB | ≈3MB | ≈572MB | ≈11MB | ≈171MB | ≈2MB | ≈25MB | N/A<sup>1</sup>|
-| ***Windows (x86)*** | ≈306MB | ? | ≈501MB | ? | ? | ? | ? | N/A<sup>1</sup>|
-| ***Windows (ARM64)*** | ≈372MB | ? | ≈551MB | ? | ? | ? | ? | N/A<sup>1</sup>|
+| ***Windows (x64)*** | ≈374MB | ≈3MB | ≈585MB | ≈11MB | ≈171MB | ≈2MB | ≈25MB | N/A<sup>1</sup>|
+| ***Windows (x86)*** | ≈306MB | ? | ≈512MB | ? | ? | ? | ? | N/A<sup>1</sup>|
+| ***Windows (ARM64)*** | ≈373MB | ? | ≈561MB | ? | ? | ? | ? | N/A<sup>1</sup>|
 | ***MacOS (x64)*** | ≈275MB | ? | ≈462MB | ? | ? | ? | ? | N/A<sup>1</sup>|
 | ***MacOS (arm64)*** | ≈268MB | ≈5MB | ≈423MB | ≈8MB | ? | ≈2MB | ? | N/A<sup>1</sup>|
 | ***Linux (x64)*** | ≈286MB | ≈4MB | ≈549MB | ≈9MB | ≈171MB | ≈2MB | ? | N/A<sup>1</sup>|
@@ -98,20 +98,20 @@ See source in [benchmark/01-empty-app](https://github.com/Elanis/web-to-desktop-
 
 |  | [Electron](https://github.com/electron/electron) | [Tauri](https://github.com/tauri-apps/tauri) | [NW.JS](https://github.com/nwjs/nw.js) | [Wails](https://github.com/wailsapp/wails) | [NodeGui](https://github.com/nodegui/nodegui) | [Neutralino](https://github.com/neutralinojs/neutralinojs) | [Flutter](https://github.com/flutter/flutter) | [.Net MAUI w/ Vue](https://github.com/dotnet/maui) |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| ***Windows (x64)*** | ≈8678ms | ≈224811ms | ≈11675ms | ≈6000ms | ≈2064ms | ≈211ms | ≈43675ms | N/A<sup>1</sup>|
-| ***Windows (x86)*** | ≈7730ms | ? | ≈11675ms | ? | ? | ? | ? | N/A<sup>1</sup>|
-| ***Windows (ARM64)*** | ≈8678ms | ? | ≈11675ms | ? | ? | ? | ? | N/A<sup>1</sup>|
+| ***Windows (x64)*** | ≈5879ms | ≈235722ms | ≈9112ms | ≈5790ms | ≈1868ms | ≈413ms | ≈45154ms | N/A<sup>1</sup>|
+| ***Windows (x86)*** | ≈7730ms | ? | ≈9112ms | ? | ? | ? | ? | N/A<sup>1</sup>|
+| ***Windows (ARM64)*** | ≈5879ms | ? | ≈9112ms | ? | ? | ? | ? | N/A<sup>1</sup>|
 | ***MacOS (x64)*** | ≈1862ms | ? | ≈10998ms | ? | ? | ? | ? | N/A<sup>1</sup>|
-| ***MacOS (arm64)*** | ≈1862ms | ≈134492ms | ≈10998ms | ≈25173ms | ? | ≈211ms | ? | N/A<sup>1</sup>|
-| ***Linux (x64)*** | ≈832ms | ≈169570ms | ≈10772ms | ≈14388ms | ≈397ms | ≈211ms | ? | N/A<sup>1</sup>|
+| ***MacOS (arm64)*** | ≈1862ms | ≈134492ms | ≈10998ms | ≈25173ms | ? | ≈413ms | ? | N/A<sup>1</sup>|
+| ***Linux (x64)*** | ≈832ms | ≈169570ms | ≈10772ms | ≈14388ms | ≈397ms | ≈413ms | ? | N/A<sup>1</sup>|
 | ***Linux (ARMv7l)*** | ≈990ms | ? | [Requested](https://github.com/nwjs/nw.js/issues/1151) | ? | ? | ? | ? | N/A<sup>1</sup>|
-| ***Linux (ARM64)*** | ≈832ms | ? | ≈10772ms | ? | ? | ≈211ms | ? | N/A<sup>1</sup>|
+| ***Linux (ARM64)*** | ≈832ms | ? | ≈10772ms | ? | ? | ≈413ms | ? | N/A<sup>1</sup>|
 
 ### Memory Usage - (Average of runs) Median of used memory for main process and children ones) 
 
 |  | [Electron](https://github.com/electron/electron) | [Tauri](https://github.com/tauri-apps/tauri) | [NW.JS](https://github.com/nwjs/nw.js) | [Wails](https://github.com/wailsapp/wails) | [NodeGui](https://github.com/nodegui/nodegui) | [Neutralino](https://github.com/neutralinojs/neutralinojs) | [Flutter](https://github.com/flutter/flutter) | [.Net MAUI w/ Vue](https://github.com/dotnet/maui) |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| ***Windows (x64)*** | ≈369MB (Debug) => ≈279MB (Release) | ≈715MB (Debug) => ≈312MB (Release) | ≈382MB (Debug) => ≈618MB (Release) | ≈524MB (Debug) => ≈330MB (Release) | ≈14MB (Debug) | ≈565MB (Debug) => ≈502MB (Release) | ≈844MB (Debug) => ≈377MB (Release) | N/A<sup>1</sup>|
+| ***Windows (x64)*** | ≈363MB (Debug) => ≈282MB (Release) | ≈451MB (Debug) => ≈313MB (Release) | ≈548MB (Debug) => ≈367MB (Release) | ≈506MB (Debug) => ≈318MB (Release) | ≈13MB (Debug) | ≈573MB (Debug) => ≈515MB (Release) | ≈891MB (Debug) => ≈104MB (Release) | N/A<sup>1</sup>|
 | ***MacOS (arm64)*** | ≈483MB (Debug) => ≈370MB (Release) | ≈234MB (Debug) => ≈96MB (Release) | ≈398MB (Debug) => ≈657MB (Release) | ≈305MB (Debug) => ≈101MB (Release) | ≈28MB (Debug) | ≈180MB (Debug) | ≈821MB (Debug) | N/A<sup>1</sup>|
 | ***Linux (x64)*** | ≈716MB (Debug) => ≈595MB (Release) | ≈272MB (Debug) => ≈95MB (Release) | ≈1GB (Debug) => ≈1GB (Release) | ≈602MB (Debug) => ≈362MB (Release) | ≈28MB (Debug) | ≈916MB (Debug) => ≈825MB (Release) | ≈550MB (Debug) | N/A<sup>1</sup>|
 
@@ -119,7 +119,7 @@ See source in [benchmark/01-empty-app](https://github.com/Elanis/web-to-desktop-
 
 |  | [Electron](https://github.com/electron/electron) | [Tauri](https://github.com/tauri-apps/tauri) | [NW.JS](https://github.com/nwjs/nw.js) | [Wails](https://github.com/wailsapp/wails) | [NodeGui](https://github.com/nodegui/nodegui) | [Neutralino](https://github.com/neutralinojs/neutralinojs) | [Flutter](https://github.com/flutter/flutter) | [.Net MAUI w/ Vue](https://github.com/dotnet/maui) |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| ***Windows (x64)*** | ≈193MB (Debug) => ≈110MB (Release) | ≈249MB (Debug) => ≈187MB (Release) | ≈388MB (Debug) => ≈218MB (Release) | ≈366MB (Debug) => ≈193MB (Release) | ≈80MB (Debug) | ≈366MB (Debug) => ≈327MB (Release) | ≈799MB (Debug) => ≈86MB (Release) | N/A<sup>1</sup>|
+| ***Windows (x64)*** | ≈159MB (Debug) => ≈84MB (Release) | ≈250MB (Debug) => ≈181MB (Release) | ≈390MB (Debug) => ≈137MB (Release) | ≈362MB (Debug) => ≈188MB (Release) | ≈9MB (Debug) | ≈372MB (Debug) => ≈327MB (Release) | ≈861MB (Debug) => ≈82MB (Release) | N/A<sup>1</sup>|
 | ***MacOS (arm64)*** | ≈175MB (Debug) => ≈111MB (Release) | ≈89MB (Debug) => ≈76MB (Release) | ≈190MB (Debug) => ≈215MB (Release) | ≈219MB (Debug) => ≈73MB (Release) | ≈12MB (Debug) | ≈141MB (Debug) => ≈-1038746B (Release) | ≈635MB (Debug) | N/A<sup>1</sup>|
 | ***Linux (x64)*** | ≈141MB (Debug) => ≈84MB (Release) | ≈32MB (Debug) => ≈12MB (Release) | ≈473MB (Debug) => ≈198MB (Release) | ≈303MB (Debug) => ≈61MB (Release) | ≈2MB (Debug) | ≈387MB (Debug) => ≈330MB (Release) | ≈525MB (Debug) | N/A<sup>1</sup>|
 
@@ -127,7 +127,7 @@ See source in [benchmark/01-empty-app](https://github.com/Elanis/web-to-desktop-
 
 |  | [Electron](https://github.com/electron/electron) | [Tauri](https://github.com/tauri-apps/tauri) | [NW.JS](https://github.com/nwjs/nw.js) | [Wails](https://github.com/wailsapp/wails) | [NodeGui](https://github.com/nodegui/nodegui) | [Neutralino](https://github.com/neutralinojs/neutralinojs) | [Flutter](https://github.com/flutter/flutter) | [.Net MAUI w/ Vue](https://github.com/dotnet/maui) |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| ***Windows (x64)*** | ≈621ms (Debug) => ≈195ms (Release) | ≈1951ms (Debug) => ≈650ms (Release) | ≈10604ms (Debug) => ≈676ms (Release) | ≈5371ms (Debug) => ≈572ms (Release) | ? | ? | ≈14694ms (Debug) => ≈2008ms (Release) | N/A<sup>1</sup>|
+| ***Windows (x64)*** | ≈617ms (Debug) => ≈193ms (Release) | ≈2076ms (Debug) => ≈658ms (Release) | ≈12190ms (Debug) => ≈674ms (Release) | ≈5485ms (Debug) => ≈575ms (Release) | ? | ? | ≈14245ms (Debug) => ≈126ms (Release) | N/A<sup>1</sup>|
 | ***MacOS (arm64)*** | ≈599ms (Debug) => ≈431ms (Release) | ≈2566ms (Debug) => ≈1933ms (Release) | ≈7185ms (Debug) => ≈886ms (Release) | ≈6063ms (Debug) => ≈1785ms (Release) | ? | ≈1995ms (Debug) | ≈21282ms (Debug) | N/A<sup>1</sup>|
 | ***Linux (x64)*** | ≈190ms (Debug) => ≈111ms (Release) | ≈30484ms (Debug) => ≈30228ms (Release) | ≈3069ms (Debug) => ≈283ms (Release) | ≈2350ms (Debug) => ≈157ms (Release) | ? | ≈306ms (Debug) => ≈221ms (Release) | ≈29935ms (Debug) | N/A<sup>1</sup>|
 
