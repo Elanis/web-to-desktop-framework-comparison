@@ -6,7 +6,7 @@
     "build": "node build.js"
   },
   "devDependencies": {
-    "nw-builder": "^4.24.0"
+    "nw-builder": "^4.26.1"
   },
   "type": "module",
   "allowScripts": {
