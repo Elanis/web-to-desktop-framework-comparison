@@ -90,22 +90,22 @@ See source in [benchmark/01-empty-app](https://github.com/Elanis/web-to-desktop-
 | ***Windows (ARM64)*** | ≈372MB | ? | ≈551MB | ? | ? | ? | ? | N/A<sup>1</sup>|
 | ***MacOS (x64)*** | ≈275MB | ? | ≈462MB | ? | ? | ? | ? | N/A<sup>1</sup>|
 | ***MacOS (arm64)*** | ≈268MB | ≈5MB | ≈423MB | ≈8MB | ? | ≈2MB | ? | N/A<sup>1</sup>|
-| ***Linux (x64)*** | ≈286MB | ≈4MB | ≈534MB | ≈9MB | ≈171MB | ≈2MB | ? | N/A<sup>1</sup>|
+| ***Linux (x64)*** | ≈286MB | ≈4MB | ≈549MB | ≈9MB | ≈171MB | ≈2MB | ? | N/A<sup>1</sup>|
 | ***Linux (ARMv7l)*** | ≈270MB | ? | [Requested](https://github.com/nwjs/nw.js/issues/1151) | ? | ? | ? | ? | N/A<sup>1</sup>|
-| ***Linux (ARM64)*** | ≈291MB | ? | ≈535MB | ? | ? | ≈3MB | ? | N/A<sup>1</sup>|
+| ***Linux (ARM64)*** | ≈291MB | ? | ≈548MB | ? | ? | ≈3MB | ? | N/A<sup>1</sup>|
 
 ### Build time  
 
 |  | [Electron](https://github.com/electron/electron) | [Tauri](https://github.com/tauri-apps/tauri) | [NW.JS](https://github.com/nwjs/nw.js) | [Wails](https://github.com/wailsapp/wails) | [NodeGui](https://github.com/nodegui/nodegui) | [Neutralino](https://github.com/neutralinojs/neutralinojs) | [Flutter](https://github.com/flutter/flutter) | [.Net MAUI w/ Vue](https://github.com/dotnet/maui) |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| ***Windows (x64)*** | ≈8678ms | ≈224811ms | ≈11675ms | ≈6000ms | ≈2064ms | ≈307ms | ≈43675ms | N/A<sup>1</sup>|
+| ***Windows (x64)*** | ≈8678ms | ≈224811ms | ≈11675ms | ≈6000ms | ≈2064ms | ≈211ms | ≈43675ms | N/A<sup>1</sup>|
 | ***Windows (x86)*** | ≈7730ms | ? | ≈11675ms | ? | ? | ? | ? | N/A<sup>1</sup>|
 | ***Windows (ARM64)*** | ≈8678ms | ? | ≈11675ms | ? | ? | ? | ? | N/A<sup>1</sup>|
 | ***MacOS (x64)*** | ≈1862ms | ? | ≈10998ms | ? | ? | ? | ? | N/A<sup>1</sup>|
-| ***MacOS (arm64)*** | ≈1862ms | ≈134492ms | ≈10998ms | ≈25173ms | ? | ≈307ms | ? | N/A<sup>1</sup>|
-| ***Linux (x64)*** | ≈1229ms | ≈236830ms | ≈6655ms | ≈20360ms | ≈748ms | ≈307ms | ? | N/A<sup>1</sup>|
+| ***MacOS (arm64)*** | ≈1862ms | ≈134492ms | ≈10998ms | ≈25173ms | ? | ≈211ms | ? | N/A<sup>1</sup>|
+| ***Linux (x64)*** | ≈832ms | ≈169570ms | ≈10772ms | ≈14388ms | ≈397ms | ≈211ms | ? | N/A<sup>1</sup>|
 | ***Linux (ARMv7l)*** | ≈990ms | ? | [Requested](https://github.com/nwjs/nw.js/issues/1151) | ? | ? | ? | ? | N/A<sup>1</sup>|
-| ***Linux (ARM64)*** | ≈1229ms | ? | ≈6655ms | ? | ? | ≈307ms | ? | N/A<sup>1</sup>|
+| ***Linux (ARM64)*** | ≈832ms | ? | ≈10772ms | ? | ? | ≈211ms | ? | N/A<sup>1</sup>|
 
 ### Memory Usage - (Average of runs) Median of used memory for main process and children ones) 
 
@@ -113,7 +113,7 @@ See source in [benchmark/01-empty-app](https://github.com/Elanis/web-to-desktop-
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | ***Windows (x64)*** | ≈369MB (Debug) => ≈279MB (Release) | ≈715MB (Debug) => ≈312MB (Release) | ≈382MB (Debug) => ≈618MB (Release) | ≈524MB (Debug) => ≈330MB (Release) | ≈14MB (Debug) | ≈565MB (Debug) => ≈502MB (Release) | ≈844MB (Debug) => ≈377MB (Release) | N/A<sup>1</sup>|
 | ***MacOS (arm64)*** | ≈483MB (Debug) => ≈370MB (Release) | ≈234MB (Debug) => ≈96MB (Release) | ≈398MB (Debug) => ≈657MB (Release) | ≈305MB (Debug) => ≈101MB (Release) | ≈28MB (Debug) | ≈180MB (Debug) | ≈821MB (Debug) | N/A<sup>1</sup>|
-| ***Linux (x64)*** | ≈718MB (Debug) => ≈596MB (Release) | ≈270MB (Debug) => ≈94MB (Release) | ≈1GB (Debug) => ≈1GB (Release) | ≈598MB (Debug) => ≈360MB (Release) | ≈31MB (Debug) | ≈913MB (Debug) => ≈821MB (Release) | ≈556MB (Debug) | N/A<sup>1</sup>|
+| ***Linux (x64)*** | ≈716MB (Debug) => ≈595MB (Release) | ≈272MB (Debug) => ≈95MB (Release) | ≈1GB (Debug) => ≈1GB (Release) | ≈602MB (Debug) => ≈362MB (Release) | ≈28MB (Debug) | ≈916MB (Debug) => ≈825MB (Release) | ≈550MB (Debug) | N/A<sup>1</sup>|
 
 ### Memory Usage - (Average of runs) Median of difference between system measured free memory before execution and during execution)
 
@@ -121,7 +121,7 @@ See source in [benchmark/01-empty-app](https://github.com/Elanis/web-to-desktop-
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | ***Windows (x64)*** | ≈193MB (Debug) => ≈110MB (Release) | ≈249MB (Debug) => ≈187MB (Release) | ≈388MB (Debug) => ≈218MB (Release) | ≈366MB (Debug) => ≈193MB (Release) | ≈80MB (Debug) | ≈366MB (Debug) => ≈327MB (Release) | ≈799MB (Debug) => ≈86MB (Release) | N/A<sup>1</sup>|
 | ***MacOS (arm64)*** | ≈175MB (Debug) => ≈111MB (Release) | ≈89MB (Debug) => ≈76MB (Release) | ≈190MB (Debug) => ≈215MB (Release) | ≈219MB (Debug) => ≈73MB (Release) | ≈12MB (Debug) | ≈141MB (Debug) => ≈-1038746B (Release) | ≈635MB (Debug) | N/A<sup>1</sup>|
-| ***Linux (x64)*** | ≈127MB (Debug) => ≈79MB (Release) | ≈90MB (Debug) => ≈14MB (Release) | ≈403MB (Debug) => ≈171MB (Release) | ≈253MB (Debug) => ≈40MB (Release) | ≈1MB (Debug) | ≈345MB (Debug) => ≈278MB (Release) | ≈508MB (Debug) | N/A<sup>1</sup>|
+| ***Linux (x64)*** | ≈141MB (Debug) => ≈84MB (Release) | ≈32MB (Debug) => ≈12MB (Release) | ≈473MB (Debug) => ≈198MB (Release) | ≈303MB (Debug) => ≈61MB (Release) | ≈2MB (Debug) | ≈387MB (Debug) => ≈330MB (Release) | ≈525MB (Debug) | N/A<sup>1</sup>|
 
 ### Start duration  
 
@@ -129,7 +129,7 @@ See source in [benchmark/01-empty-app](https://github.com/Elanis/web-to-desktop-
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | ***Windows (x64)*** | ≈621ms (Debug) => ≈195ms (Release) | ≈1951ms (Debug) => ≈650ms (Release) | ≈10604ms (Debug) => ≈676ms (Release) | ≈5371ms (Debug) => ≈572ms (Release) | ? | ? | ≈14694ms (Debug) => ≈2008ms (Release) | N/A<sup>1</sup>|
 | ***MacOS (arm64)*** | ≈599ms (Debug) => ≈431ms (Release) | ≈2566ms (Debug) => ≈1933ms (Release) | ≈7185ms (Debug) => ≈886ms (Release) | ≈6063ms (Debug) => ≈1785ms (Release) | ? | ≈1995ms (Debug) | ≈21282ms (Debug) | N/A<sup>1</sup>|
-| ***Linux (x64)*** | ≈345ms (Debug) => ≈191ms (Release) | ≈30776ms (Debug) => ≈30343ms (Release) | ≈5057ms (Debug) => ≈517ms (Release) | ≈3849ms (Debug) => ≈271ms (Release) | ? | ≈541ms (Debug) => ≈350ms (Release) | ≈31039ms (Debug) | N/A<sup>1</sup>|
+| ***Linux (x64)*** | ≈190ms (Debug) => ≈111ms (Release) | ≈30484ms (Debug) => ≈30228ms (Release) | ≈3069ms (Debug) => ≈283ms (Release) | ≈2350ms (Debug) => ≈157ms (Release) | ? | ≈306ms (Debug) => ≈221ms (Release) | ≈29935ms (Debug) | N/A<sup>1</sup>|
 
 **<sup>1</sup>**: Benchmark WIP (See [#319](https://github.com/Elanis/web-to-desktop-framework-comparison/issues/319))  
 
