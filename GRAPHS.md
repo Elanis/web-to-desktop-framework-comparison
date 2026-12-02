@@ -10,11 +10,11 @@ gantt
 
 
 	section electron
-	124254 : 0, 124254
+	124255 : 0, 124255
 
 	
 	section tauri
-	113431 : 0, 113431
+	113432 : 0, 113432
 
 	
 	section nw.js
@@ -34,7 +34,7 @@ gantt
 
 	
 	section flutter
-	181538 : 0, 181538
+	181540 : 0, 181540
 
 	
 	section maui
