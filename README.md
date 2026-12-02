@@ -14,10 +14,10 @@ This repository has been made to create an objective comparison of multiple fram
 
 | | [Electron](https://github.com/electron/electron) | [Tauri](https://github.com/tauri-apps/tauri) | [NW.JS](https://github.com/nwjs/nw.js) | [Wails](https://github.com/wailsapp/wails) | [NodeGui](https://github.com/nodegui/nodegui) | [Neutralino](https://github.com/neutralinojs/neutralinojs) | [Flutter](https://github.com/flutter/flutter) | [.Net MAUI](https://github.com/dotnet/maui) |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **Github stars** | 124.3k | 113.4k | 41.1k | 37.2k | 9.2k | 8.7k | 181.5k | 23.3k |
-| **Forks** | 17.9k | 4.3k | 3.8k | 2k | 0.3k | 0.6k | 32k | 2k |
+| **Github stars** | NaNk | NaNk | NaNk | NaNk | NaNk | NaNk | NaNk | NaNk |
+| **Forks** | NaNk | NaNk | NaNk | NaNk | NaNk | NaNk | NaNk | NaNk |
 | **Creation date** | 2013 | 2019 | 2011 | 2019 | 2019 | 2018 | 2018 | 2020 |
-| **Last Update** | 12/2026 | 12/2026 | 11/2026 | 12/2026 | 5/2026 | 12/2026 | 12/2026 | 12/2026 |
+| **Last Update** | NaN/NaN | NaN/NaN | NaN/NaN | NaN/NaN | NaN/NaN | NaN/NaN | NaN/NaN | NaN/NaN |
 | **Framework Language** | C++, JS, Objective-C, Python | Rust | C++ | Go | C++ | C++ | C, C++, Dart | C# |
 | **Usage Language - Back** | JS, C++ | Rust | JS, C++ | Go | JS, C++ | JS, C++ | Dart | C# |
 | **Usage Language - Front** | HTML, CSS, JS | HTML, CSS, JS | HTML, CSS, JS | HTML, CSS, JS | HTML, CSS, JS | HTML, CSS, JS | Dart | C# |
