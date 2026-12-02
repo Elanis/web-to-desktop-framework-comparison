@@ -67,4 +67,3 @@ updates:
       interval: monthly
     cooldown:
       default-days: 3
-
