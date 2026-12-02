@@ -10,35 +10,35 @@ gantt
 
 
 	section electron
-	undefined : 0, undefined
+	124254 : 0, 124254
 
 	
 	section tauri
-	undefined : 0, undefined
+	113431 : 0, 113431
 
 	
 	section nw.js
-	undefined : 0, undefined
+	41138 : 0, 41138
 
 	
 	section wails
-	undefined : 0, undefined
+	37251 : 0, 37251
 
 	
 	section nodegui
-	undefined : 0, undefined
+	9234 : 0, 9234
 
 	
 	section neutralinojs
-	undefined : 0, undefined
+	8700 : 0, 8700
 
 	
 	section flutter
-	undefined : 0, undefined
+	181538 : 0, 181538
 
 	
 	section maui
-	undefined : 0, undefined
+	23320 : 0, 23320
 
 	
 ```
@@ -52,35 +52,35 @@ gantt
 
 
 	section electron
-	undefined : 0, undefined
+	17931 : 0, 17931
 
 	
 	section tauri
-	undefined : 0, undefined
+	4254 : 0, 4254
 
 	
 	section nw.js
-	undefined : 0, undefined
+	3845 : 0, 3845
 
 	
 	section wails
-	undefined : 0, undefined
+	1951 : 0, 1951
 
 	
 	section nodegui
-	undefined : 0, undefined
+	311 : 0, 311
 
 	
 	section neutralinojs
-	undefined : 0, undefined
+	556 : 0, 556
 
 	
 	section flutter
-	undefined : 0, undefined
+	31980 : 0, 31980
 
 	
 	section maui
-	undefined : 0, undefined
+	2005 : 0, 2005
 
 	
 ```
