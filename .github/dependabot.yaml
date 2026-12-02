@@ -1,79 +1,69 @@
 ---
 version: 2
 updates:
+  - package-ecosystem: cargo
+    directories: 
+      - "benchmark/01-empty-app/tauri/src-tauri"
+      - "benchmark/02-empty-app-frameless/tauri/src-tauri"
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 3
+
+  - package-ecosystem: gomod
+    directories: 
+      - "benchmark/01-empty-app/wails"
+      - "benchmark/02-empty-app-frameless/wails"
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 3
+
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: monthly
+    cooldown:
+      default-days: 3
+
   - package-ecosystem: "nuget"
     directory: "benchmark/01-empty-app/DotnetMauiVue"
     schedule:
       interval: monthly
+    cooldown:
+      default-days: 3
+
   - package-ecosystem: npm
-    directory: "benchmark/01-empty-app/DotnetMauiVue/vue-project"
+    directories: 
+      - "benchmark/01-empty-app/DotnetMauiVue/vue-project"
+      - "benchmark/01-empty-app/electron"
+      - "benchmark/01-empty-app/nodegui"
+      - "benchmark/01-empty-app/nw.js"
+      - "benchmark/01-empty-app/tauri"
+      - "benchmark/01-empty-app/wails/frontend"
+      - "benchmark/02-empty-app-frameless/electron"
+      - "benchmark/02-empty-app-frameless/nodegui"
+      - "benchmark/02-empty-app-frameless/nw.js"
+      - "benchmark/02-empty-app-frameless/tauri"
+      - "benchmark/02-empty-app-frameless/wails/frontend"
+      - "runner"
     schedule:
       interval: monthly
-  - package-ecosystem: npm
-    directory: "benchmark/01-empty-app/electron"
-    schedule:
-      interval: monthly
+    cooldown:
+      default-days: 3
+    groups:
+      versions:
+        applies-to: version-updates
+        patterns:
+          - "*"
+      security:
+        applies-to: security-updates
+        patterns:
+          - "*"
+  
   - package-ecosystem: pub
     directory: "benchmark/01-empty-app/flutter"
     schedule:
       interval: monthly
-  - package-ecosystem: npm
-    directory: "benchmark/01-empty-app/nodegui"
-    schedule:
-      interval: monthly
-  - package-ecosystem: npm
-    directory: "benchmark/01-empty-app/nw.js"
-    schedule:
-      interval: monthly
-  - package-ecosystem: npm
-    directory: "benchmark/01-empty-app/tauri"
-    schedule:
-      interval: monthly
-  - package-ecosystem: cargo
-    directory: "benchmark/01-empty-app/tauri/src-tauri"
-    schedule:
-      interval: monthly
-  - package-ecosystem: npm
-    directory: "benchmark/01-empty-app/wails/frontend"
-    schedule:
-      interval: monthly
-  - package-ecosystem: gomod
-    directory: "benchmark/01-empty-app/wails"
-    schedule:
-      interval: monthly
-  - package-ecosystem: npm
-    directory: "benchmark/02-empty-app-frameless/electron"
-    schedule:
-      interval: monthly
-  - package-ecosystem: npm
-    directory: "benchmark/02-empty-app-frameless/nodegui"
-    schedule:
-      interval: monthly
-  - package-ecosystem: npm
-    directory: "benchmark/02-empty-app-frameless/nw.js"
-    schedule:
-      interval: monthly
-  - package-ecosystem: npm
-    directory: "benchmark/02-empty-app-frameless/tauri"
-    schedule:
-      interval: monthly
-  - package-ecosystem: cargo
-    directory: "benchmark/02-empty-app-frameless/tauri/src-tauri"
-    schedule:
-      interval: monthly
-  - package-ecosystem: npm
-    directory: "benchmark/02-empty-app-frameless/wails/frontend"
-    schedule:
-      interval: monthly
-  - package-ecosystem: gomod
-    directory: "benchmark/02-empty-app-frameless/wails"
-    schedule:
-      interval: monthly
-  - package-ecosystem: npm
-    directory: runner
-    schedule:
-      interval: monthly
+    cooldown:
+      default-days: 3
