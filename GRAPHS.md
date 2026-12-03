@@ -10,19 +10,19 @@ gantt
 
 
 	section electron
-	124255 : 0, 124255
+	124279 : 0, 124279
 
 	
 	section tauri
-	113435 : 0, 113435
+	113484 : 0, 113484
 
 	
 	section nw.js
-	41138 : 0, 41138
+	41139 : 0, 41139
 
 	
 	section wails
-	37251 : 0, 37251
+	37260 : 0, 37260
 
 	
 	section nodegui
@@ -30,15 +30,15 @@ gantt
 
 	
 	section neutralinojs
-	8700 : 0, 8700
+	8703 : 0, 8703
 
 	
 	section flutter
-	181541 : 0, 181541
+	181576 : 0, 181576
 
 	
 	section maui
-	23320 : 0, 23320
+	23319 : 0, 23319
 
 	
 ```
@@ -52,11 +52,11 @@ gantt
 
 
 	section electron
-	17931 : 0, 17931
+	17935 : 0, 17935
 
 	
 	section tauri
-	4254 : 0, 4254
+	4258 : 0, 4258
 
 	
 	section nw.js
@@ -64,7 +64,7 @@ gantt
 
 	
 	section wails
-	1951 : 0, 1951
+	1953 : 0, 1953
 
 	
 	section nodegui
@@ -72,15 +72,15 @@ gantt
 
 	
 	section neutralinojs
-	556 : 0, 556
+	557 : 0, 557
 
 	
 	section flutter
-	31980 : 0, 31980
+	31983 : 0, 31983
 
 	
 	section maui
-	2005 : 0, 2005
+	2007 : 0, 2007
 
 	
 ```
