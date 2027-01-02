@@ -9,6 +9,15 @@ updates:
       interval: monthly
     cooldown:
       default-days: 3
+    groups:
+      versions:
+        applies-to: version-updates
+        patterns:
+          - "*"
+      security:
+        applies-to: security-updates
+        patterns:
+          - "*"
 
   - package-ecosystem: gomod
     directories: 
