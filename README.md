@@ -5,10 +5,10 @@ This repository has been made to create an objective comparison of multiple fram
 
 ## Table Of Content
 - [Major characteristics](#major-characteristics)
-- [Operating systems](#operating-systems)
+- [Operating systems](#operating-systems-support)
 - [Benchmarks](#benchmarks)
-  * [01 - Empty app](#01---empty-app)
-  * [02 - Empty app (Frameless)](#02---empty-app-frameless)
+  * [01 - Empty app](#01-empty-app)
+  * [02 - Empty app (Frameless)](#02-empty-app-frameless)
 
 ## Major characteristics
 
