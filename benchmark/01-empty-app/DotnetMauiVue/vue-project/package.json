@@ -10,23 +10,23 @@
     "type-check": "vue-tsc --noEmit -p tsconfig.vitest.json --composite false"
   },
   "dependencies": {
-    "pinia": "^4.1.0",
-    "vue": "^3.5.46",
-    "vue-router": "^5.5.3"
+    "pinia": "^4.1.1",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.7"
   },
   "devDependencies": {
     "@dotnet/jsinterop": "^3.1.31",
     "@types/jsdom": "^30.0.0",
-    "@types/node": "^26.6.11",
-    "@vitejs/plugin-vue": "^6.0.11",
+    "@types/node": "^26.6.12",
+    "@vitejs/plugin-vue": "^6.1.2",
     "@vue/test-utils": "^2.6.0",
     "@vue/tsconfig": "^0.9.1",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.3.0",
     "npm-run-all": "^4.1.5",
-    "prettier": "^3.10.1",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.0",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2",
-    "vue-tsc": "^3.3.14"
+    "vue-tsc": "^3.4.5"
   }
 }
