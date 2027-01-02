@@ -14,7 +14,7 @@ gantt
 
 	
 	section tauri
-	114485 : 0, 114485
+	114488 : 0, 114488
 
 	
 	section nw.js
@@ -34,7 +34,7 @@ gantt
 
 	
 	section flutter
-	182012 : 0, 182012
+	182011 : 0, 182011
 
 	
 	section maui
