@@ -149,22 +149,22 @@ See source in [benchmark/02-empty-app-frameless](https://github.com/Elanis/web-t
 | ***Windows (ARM64)*** | ≈373MB | ? | ≈561MB | ? | ? | ? | N/A<sup>1</sup>| N/A<sup>2</sup>|
 | ***MacOS (x64)*** | ≈275MB | ? | ≈478MB | ? | ? | ? | N/A<sup>1</sup>| N/A<sup>2</sup>|
 | ***MacOS (arm64)*** | ≈268MB | ≈5MB | ≈437MB | ≈8MB | ? | ≈2MB | N/A<sup>1</sup>| N/A<sup>2</sup>|
-| ***Linux (x64)*** | ≈286MB | ≈4MB | ≈549MB | ≈9MB | ≈171MB | ≈2MB | N/A<sup>1</sup>| N/A<sup>2</sup>|
+| ***Linux (x64)*** | ≈285MB | ≈4MB | ≈545MB | ≈9MB | ≈171MB | ≈2MB | N/A<sup>1</sup>| N/A<sup>2</sup>|
 | ***Linux (ARMv7l)*** | ≈270MB | ? | [Requested](https://github.com/nwjs/nw.js/issues/1151) | ? | ? | ? | N/A<sup>1</sup>| N/A<sup>2</sup>|
-| ***Linux (ARM64)*** | ≈291MB | ? | ≈548MB | ? | ? | ≈3MB | N/A<sup>1</sup>| N/A<sup>2</sup>|
+| ***Linux (ARM64)*** | ≈290MB | ? | ≈541MB | ? | ? | ≈3MB | N/A<sup>1</sup>| N/A<sup>2</sup>|
 
 ### Build time  
 
 |  | [Electron](https://github.com/electron/electron) | [Tauri](https://github.com/tauri-apps/tauri) | [NW.JS](https://github.com/nwjs/nw.js) | [Wails](https://github.com/wailsapp/wails) | [NodeGui](https://github.com/nodegui/nodegui) | [Neutralino](https://github.com/neutralinojs/neutralinojs) | [Flutter](https://github.com/flutter/flutter) | [.Net MAUI w/ Vue](https://github.com/dotnet/maui) |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| ***Windows (x64)*** | ≈6548ms | ≈238808ms | ≈9308ms | ≈5832ms | ≈1970ms | ≈326ms | N/A<sup>1</sup>| N/A<sup>2</sup>|
+| ***Windows (x64)*** | ≈6548ms | ≈238808ms | ≈9308ms | ≈5832ms | ≈1970ms | ≈263ms | N/A<sup>1</sup>| N/A<sup>2</sup>|
 | ***Windows (x86)*** | ≈7533ms | ? | ≈9308ms | ? | ? | ? | N/A<sup>1</sup>| N/A<sup>2</sup>|
 | ***Windows (ARM64)*** | ≈6548ms | ? | ≈9308ms | ? | ? | ? | N/A<sup>1</sup>| N/A<sup>2</sup>|
 | ***MacOS (x64)*** | ≈2108ms | ? | ≈11233ms | ? | ? | ? | N/A<sup>1</sup>| N/A<sup>2</sup>|
-| ***MacOS (arm64)*** | ≈2108ms | ≈127449ms | ≈11233ms | ≈23837ms | ? | ≈326ms | N/A<sup>1</sup>| N/A<sup>2</sup>|
-| ***Linux (x64)*** | ≈831ms | ≈160857ms | ≈9283ms | ≈13503ms | ≈400ms | ≈326ms | N/A<sup>1</sup>| N/A<sup>2</sup>|
+| ***MacOS (arm64)*** | ≈2108ms | ≈127449ms | ≈11233ms | ≈23837ms | ? | ≈263ms | N/A<sup>1</sup>| N/A<sup>2</sup>|
+| ***Linux (x64)*** | ≈1026ms | ≈200919ms | ≈7055ms | ≈15485ms | ≈3152ms | ≈263ms | N/A<sup>1</sup>| N/A<sup>2</sup>|
 | ***Linux (ARMv7l)*** | ≈1040ms | ? | [Requested](https://github.com/nwjs/nw.js/issues/1151) | ? | ? | ? | N/A<sup>1</sup>| N/A<sup>2</sup>|
-| ***Linux (ARM64)*** | ≈831ms | ? | ≈9283ms | ? | ? | ≈326ms | N/A<sup>1</sup>| N/A<sup>2</sup>|
+| ***Linux (ARM64)*** | ≈1026ms | ? | ≈7055ms | ? | ? | ≈263ms | N/A<sup>1</sup>| N/A<sup>2</sup>|
 
 ### Memory Usage - (Average of runs) Median of used memory for main process and children ones) 
 
@@ -172,7 +172,7 @@ See source in [benchmark/02-empty-app-frameless](https://github.com/Elanis/web-t
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | ***Windows (x64)*** | ≈361MB (Debug) => ≈277MB (Release) | ≈453MB (Debug) => ≈313MB (Release) | ≈529MB (Debug) => ≈363MB (Release) | ≈515MB (Debug) => ≈319MB (Release) | ≈14MB (Debug) | ≈576MB (Debug) => ≈516MB (Release) | N/A<sup>1</sup>| N/A<sup>2</sup>|
 | ***MacOS (arm64)*** | ≈479MB (Debug) => ≈367MB (Release) | ≈229MB (Debug) => ≈89MB (Release) | ≈405MB (Debug) => ≈471MB (Release) | ≈299MB (Debug) => ≈92MB (Release) | ≈27MB (Debug) | ≈179MB (Debug) | N/A<sup>1</sup>| N/A<sup>2</sup>|
-| ***Linux (x64)*** | ≈711MB (Debug) => ≈590MB (Release) | ≈272MB (Debug) => ≈95MB (Release) | ≈1GB (Debug) => ≈1GB (Release) | ≈601MB (Debug) => ≈362MB (Release) | ≈29MB (Debug) | ≈918MB (Debug) => ≈824MB (Release) | N/A<sup>1</sup>| N/A<sup>2</sup>|
+| ***Linux (x64)*** | ≈718MB (Debug) => ≈595MB (Release) | ≈272MB (Debug) => ≈95MB (Release) | ≈1GB (Debug) => ≈1GB (Release) | ≈602MB (Debug) => ≈363MB (Release) | ≈308MB (Debug) | ≈919MB (Debug) => ≈825MB (Release) | N/A<sup>1</sup>| N/A<sup>2</sup>|
 
 ### Memory Usage - (Average of runs) Median of difference between system measured free memory before execution and during execution)
 
@@ -180,7 +180,7 @@ See source in [benchmark/02-empty-app-frameless](https://github.com/Elanis/web-t
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | ***Windows (x64)*** | ≈215MB (Debug) => ≈100MB (Release) | ≈282MB (Debug) => ≈182MB (Release) | ≈351MB (Debug) => ≈129MB (Release) | ≈374MB (Debug) => ≈190MB (Release) | ≈11MB (Debug) | ≈359MB (Debug) => ≈347MB (Release) | N/A<sup>1</sup>| N/A<sup>2</sup>|
 | ***MacOS (arm64)*** | ≈76MB (Debug) => ≈88MB (Release) | ≈154MB (Debug) => ≈77MB (Release) | ≈205MB (Debug) => ≈152MB (Release) | ≈241MB (Debug) => ≈77MB (Release) | ≈12MB (Debug) | ≈143MB (Debug) => ≈-86836B (Release) | N/A<sup>1</sup>| N/A<sup>2</sup>|
-| ***Linux (x64)*** | ≈150MB (Debug) => ≈109MB (Release) | ≈87MB (Debug) => ≈10MB (Release) | ≈460MB (Debug) => ≈180MB (Release) | ≈274MB (Debug) => ≈69MB (Release) | ≈1MB (Debug) | ≈378MB (Debug) => ≈331MB (Release) | N/A<sup>1</sup>| N/A<sup>2</sup>|
+| ***Linux (x64)*** | ≈148MB (Debug) => ≈117MB (Release) | ≈52MB (Debug) => ≈15MB (Release) | ≈392MB (Debug) => ≈182MB (Release) | ≈274MB (Debug) => ≈52MB (Release) | ≈142MB (Debug) | ≈375MB (Debug) => ≈328MB (Release) | N/A<sup>1</sup>| N/A<sup>2</sup>|
 
 ### Start duration  
 
@@ -188,7 +188,7 @@ See source in [benchmark/02-empty-app-frameless](https://github.com/Elanis/web-t
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | ***Windows (x64)*** | ≈631ms (Debug) => ≈195ms (Release) | ≈2129ms (Debug) => ≈632ms (Release) | ≈12749ms (Debug) => ≈674ms (Release) | ≈5462ms (Debug) => ≈594ms (Release) | ? | ? | N/A<sup>1</sup>| N/A<sup>2</sup>|
 | ***MacOS (arm64)*** | ≈681ms (Debug) => ≈477ms (Release) | ≈2249ms (Debug) => ≈1960ms (Release) | ≈8073ms (Debug) => ≈1312ms (Release) | ≈5910ms (Debug) => ≈1671ms (Release) | ? | ≈2132ms (Debug) | N/A<sup>1</sup>| N/A<sup>2</sup>|
-| ***Linux (x64)*** | ≈188ms (Debug) => ≈99ms (Release) | ≈30428ms (Debug) => ≈30190ms (Release) | ≈3106ms (Debug) => ≈300ms (Release) | ≈2277ms (Debug) => ≈161ms (Release) | ? | ≈308ms (Debug) => ≈204ms (Release) | N/A<sup>1</sup>| N/A<sup>2</sup>|
+| ***Linux (x64)*** | ≈282ms (Debug) => ≈167ms (Release) | ≈30625ms (Debug) => ≈30271ms (Release) | ≈2664ms (Debug) => ≈380ms (Release) | ≈2994ms (Debug) => ≈217ms (Release) | ? | ≈440ms (Debug) => ≈285ms (Release) | N/A<sup>1</sup>| N/A<sup>2</sup>|
 
 **<sup>1</sup>**: Frameless mode not supported yet  
 **<sup>2</sup>**: Frameless mode not working  
