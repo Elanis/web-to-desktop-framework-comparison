@@ -14,7 +14,7 @@ gantt
 
 	
 	section tauri
-	114484 : 0, 114484
+	114485 : 0, 114485
 
 	
 	section nw.js
